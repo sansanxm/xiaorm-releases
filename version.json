@@ -1,0 +1,21 @@
+{
+  "version": "1.7.1",
+  "release_date": "2026-12-06",
+  "notes": "Phát hành chính thức Xiao RM v1.7.1 đa nền tảng (Windows, macOS, Android & iOS/iPadOS): Ra mắt XiaoRM_Teacher.ipa hỗ trợ chiếu toàn màn hình iPhone/iPad (ReplayKit), Trackpad + Zoom, sửa lỗi đè Menu Bar khi trình chiếu trên macOS và tối ưu kết nối tự động 2.5s trên Windows.",
+  "win_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher.exe?v=1.7.1",
+  "win_teacher_sha256": "29a326c8372ff1c338d0b7bad6df8414556fd67410fe5fec45570bf8783b99c2",
+  "win_setup_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Setup.exe?v=1.7.1",
+  "win_setup_sha256": "ad23cc72df330c887c62e48f112433c74701db759f72d6493a27379a1217ff04",
+  "win_student_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Student.exe?v=1.7.1",
+  "win_student_sha256": "17ad64ad8c64de276fddf784e094a46d00c7823e492f911bf901c501981b3f53",
+  "mac_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher_Mac.zip?v=1.7.1",
+  "mac_teacher_sha256": "d461654a5917d65d821c2597e2f59822652762645142f76a229729b554d0cdce",
+  "mac_setup_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Setup_Mac.zip?v=1.7.1",
+  "mac_setup_sha256": "1ab1e7a22fac8411e55f320b2870d36be66197cb01b142cfc5aac0bd36fd53c0",
+  "mac_student_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Student_Mac.zip?v=1.7.1",
+  "mac_student_sha256": "0df012868670053dc92a1abf23ac803dd0b590a02c97a71107dc511bd08465e4",
+  "android_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher.apk?v=1.7.1",
+  "android_teacher_sha256": "23813f7d5df6bc4ee4fd4c9d484dff4a402dadf40a56837314b4159356a26ab7",
+  "ios_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher.ipa?v=1.7.1",
+  "ios_teacher_sha256": "790dea4b0bb2017b1c965a650a620cba17dfa1ab3f234a32e2d22c157f662b9e"
+}
