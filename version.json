@@ -1,0 +1,21 @@
+{
+  "version": "1.7.6",
+  "release_date": "2026-12-08",
+  "notes": "Căn giữa thanh công cụ phía trên và dòng bản quyền trên cả Windows và macOS",
+  "win_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher.exe?v=1.7.6",
+  "win_teacher_sha256": "788247d7fe7dc8a8657c0940b43e966346b2947b219c4cd60240285f7ec03713",
+  "win_setup_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Setup.exe?v=1.7.6",
+  "win_setup_sha256": "e0cd3ca235a35c44a343a29e00b7f88266f666dc5313e07803497c2a98e46072",
+  "win_student_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Student.exe?v=1.7.6",
+  "win_student_sha256": "b4eab834e23c4959deed6c0b7d22487df3ce8da09a127968364c199a682df7f8",
+  "mac_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher_Mac.zip?v=1.7.6",
+  "mac_teacher_sha256": "f1f97676d06d7de9aae91d84383b6e36118fccef8a6c10966d361ca3274fd583",
+  "mac_setup_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Setup_Mac.zip?v=1.7.6",
+  "mac_setup_sha256": "7bd35272dcbba48571720630567f8e0347e4863a2ca6b1f934b6623a7d7b8edc",
+  "mac_student_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Student_Mac.zip?v=1.7.6",
+  "mac_student_sha256": "a2aec6ae7a21d56e12409504fc093fc57dd897f15d7138b8ce0120ad6b6d8dec",
+  "android_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher.apk?v=1.7.6",
+  "android_teacher_sha256": "7632ef06be4ebe0b3359d9874ef0524bfc32993b846216327e88544b654579e9",
+  "ios_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher.ipa?v=1.7.6",
+  "ios_teacher_sha256": "527c1014dd2ab43e0e17229211c69a1bbcce73be9825e165e4e7c2d64f5ba89c"
+}
