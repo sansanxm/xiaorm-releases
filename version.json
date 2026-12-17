@@ -1,0 +1,21 @@
+{
+  "version": "1.8.5",
+  "release_date": "2026-12-17",
+  "notes": "Giao diện phẳng hoàn toàn chuẩn Apple Native kết hợp bộ icon nhiều màu sắc nét trên cả macOS và Windows",
+  "win_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher.exe?v=1.8.5",
+  "win_teacher_sha256": "b8eaa4c06ce564b201aee1cd5c905917fc37e92cd5fbfc2a38bdff28f264600d",
+  "win_setup_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Setup.exe?v=1.8.5",
+  "win_setup_sha256": "dedfeab83a14e0c5878551029183020a3ef13202b349ad0227e7ec70bcb26ce9",
+  "win_student_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Student.exe?v=1.8.5",
+  "win_student_sha256": "01fdde2f121077edd2eb4a26d30adc5fed834a40be61291638a7f394f9d45574",
+  "mac_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher_Mac.zip?v=1.8.5",
+  "mac_teacher_sha256": "3b0e05f6706c812230f697a4e68d3d150e8859348bea9bf2e097b6c2c99a14af",
+  "mac_setup_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Setup_Mac.zip?v=1.8.5",
+  "mac_setup_sha256": "f2b9f0fe12f0521c2692da66ec76f8034da690788987f1612215e041846fae7a",
+  "mac_student_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Student_Mac.zip?v=1.8.5",
+  "mac_student_sha256": "3c6f5af0edcba524d50535835ccfe8a08ab63dc8ef4ffb056afddd1de899af65",
+  "android_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher.apk?v=1.8.5",
+  "android_teacher_sha256": "25d2b518546b5333e1ea736246aef0de1c6a9fac264d1dcfd58773e75ea62deb",
+  "ios_teacher_url": "https://raw.githubusercontent.com/sansanxm/xiaorm-releases/main/downloads/XiaoRM_Teacher.ipa?v=1.8.5",
+  "ios_teacher_sha256": "527c1014dd2ab43e0e17229211c69a1bbcce73be9825e165e4e7c2d64f5ba89c"
+}
